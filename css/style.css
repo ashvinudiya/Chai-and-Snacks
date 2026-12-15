@@ -680,3 +680,165 @@ footer {
         padding: 22px;
     }
 }
+/* ============================= */
+/* ABOUT PAGE DESIGN */
+/* ============================= */
+
+.about-hero {
+    background: linear-gradient(135deg, #4e342e, #795548);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.about-hero h2 {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.about-hero p {
+    font-size: 18px;
+    color: #ffcc80;
+}
+
+/* Our Story Section */
+
+.about-story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    padding: 70px 8%;
+    background: #fff8ef;
+}
+
+.about-story-content h2 {
+    font-size: 34px;
+    color: #4e342e;
+    margin-bottom: 20px;
+}
+
+.about-story-content p {
+    color: #795548;
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+.about-story-image img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+}
+
+/* Why Choose Us */
+
+.why-choose {
+    text-align: center;
+    padding: 65px 8%;
+    background: #efdfca;
+}
+
+.why-choose h2 {
+    font-size: 34px;
+    color: #4e342e;
+    margin-bottom: 10px;
+}
+
+.about-subtitle {
+    color: #795548;
+    margin-bottom: 40px;
+}
+
+.about-features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.about-card {
+    background: white;
+    padding: 30px 22px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.14);
+}
+
+.about-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.about-card h3 {
+    color: #4e342e;
+    margin-bottom: 12px;
+}
+
+.about-card p {
+    color: #795548;
+    line-height: 1.7;
+}
+
+/* Mission and Vision */
+
+.mission-vision {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    padding: 65px 8%;
+    background: #fff8ef;
+}
+
+.mission-box,
+.vision-box {
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    border-left: 5px solid #8d6e63;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.mission-box h2,
+.vision-box h2 {
+    color: #4e342e;
+    margin-bottom: 15px;
+}
+
+.mission-box p,
+.vision-box p {
+    color: #795548;
+    line-height: 1.8;
+}
+
+/* About Page Responsive Design */
+
+@media (max-width: 768px) {
+
+    .about-hero h2 {
+        font-size: 30px;
+    }
+
+    .about-story {
+        grid-template-columns: 1fr;
+        padding: 45px 6%;
+    }
+
+    .about-story-image img {
+        height: 250px;
+    }
+
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+
+    .mission-vision {
+        grid-template-columns: 1fr;
+        padding: 45px 6%;
+    }
+}
